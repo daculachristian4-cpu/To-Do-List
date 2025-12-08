@@ -5,6 +5,27 @@
     padding: 0;
     box-sizing: border-box;
 }
+/* Owner Name Top Center */
+.owner-name {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+.owner-name h1 {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.owner-name p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 4px;
+    letter-spacing: 1px;
+}
+
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
